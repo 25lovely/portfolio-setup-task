@@ -1,6 +1,6 @@
 # Portfolio Setup Task
 
-**Lovely Robles:** 
+**Lovely Robles** 
 
 ## Overview
 
